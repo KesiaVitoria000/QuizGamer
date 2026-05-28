@@ -21,58 +21,65 @@ import { View,
  // uma lista de (array) de objetos
  //cada objeto é uma pergunta com suas opções de perguntas e respostas corretas
 
- const perguntas = [
+const PERGUNTAS = [
   {
-    pergunta:'Qual a empresa criou o React?',
-    opcoes:['Google', 'Meta', 'Microsoft', 'Apple'],
+    pergunta: 'Qual empresa criou o React?',
+    opcoes: ['Google', 'Meta', 'Microsoft', 'Apple'],
     correta: 'Meta',
-    emoji: '⚛️'
+    emoji: '⚛️',
   },
   {
-    
-    pergunta:'Qual a linguagem o React Native usa?',
-    opcoes:['Pyton', 'javascipt'],
+    pergunta: 'Qual linguagem o React Native usa?',
+    opcoes: ['Python', 'Java', 'JavaScript', 'PHP'],
     correta: 'JavaScript',
-    emoji: '⚛️'
-  }
-
-  {
-    
-    pergunta:'Qual o hook usam para criar estado?',
-    opcoes:['Prps', 'Hooks','Estado(State)', 'componentes'],
-    correta: 'Estado(State)',
-    emoji: '⚛️'
+    emoji: '💛',
   },
-
   {
-    
-    pergunta:'O que JSK significa?',
-    opcoes:['Java Style Extension', 'JavaScript XML', 'JSON Syntax extra', 'Just Some example'],
+    pergunta: 'Qual hook usamos para criar estado?',
+    opcoes: ['useEffect', 'useState', 'useRouter', 'useHtml'],
+    correta: 'useState',
+    emoji: '🪝',
+  },
+  {
+    pergunta: 'O que JSX significa?',
+    opcoes: ['Java Style Extension', 'JavaScript XML', 'JSON Syntax eXtra', 'Just Some eXample'],
     correta: 'JavaScript XML',
-    emoji: '🏷️'
+    emoji: '🏷️',
   },
-
-  {  
-    
-    pergunta:'O que é um componente no React?',
-    opcoes:['Um banco de dados', 'Um pedaço reutilizável da tela', 'um servidor','um arquivo css'],
-    correta: 'um pedaço reutilizável da tela',
-    emoji: '🧠'
+  {
+    pergunta: 'Como chamamos as "caixinhas de memória" do React?',
+    opcoes: ['Props', 'Hooks', 'Estado (State)', 'Componentes'],
+    correta: 'Estado (State)',
+    emoji: '🧠',
   },
-
-    {
-    
-    pergunta:'Qual a empresa criou o React?',
-    opcoes:['Google', 'Meta', 'Microsoft', 'Apple'],
-    correta: 'Meta',
-    emoji: '⚛️'
+  {
+    pergunta: 'O que é um componente no React?',
+    opcoes: ['Um banco de dados', 'Um pedaço reutilizável da tela', 'Um servidor', 'Um arquivo CSS'],
+    correta: 'Um pedaço reutilizável da tela',
+    emoji: '🧩',
   },
-
-    {
-    
-    pergunta:'Qual a empresa criou o React?',
-    opcoes:['Google', 'Meta', 'Microsoft', 'Apple'],
-    correta: 'Meta',
-    emoji: '⚛️'
+  {
+    pergunta: 'Como passamos informações para um componente filho?',
+    opcoes: ['useState', 'Props', 'StyleSheet', 'import'],
+    correta: 'Props',
+    emoji: '📦',
   },
- ];
+  {
+    pergunta: 'Qual hook executa algo quando a tela carrega?',
+    opcoes: ['useState', 'useRef', 'useEffect', 'useContext'],
+    correta: 'useEffect',
+    emoji: '⚡',
+  },
+  {
+    pergunta: 'O que o .map() faz em um array?',
+    opcoes: ['Apaga os itens', 'Encontra um item', 'Percorre e transforma cada item', 'Ordena a lista'],
+    correta: 'Percorre e transforma cada item',
+    emoji: '🔄',
+  },
+  {
+    pergunta: 'No React Native, qual componente usamos para mostrar texto?',
+    opcoes: ['Label', 'p', 'Text', 'span'],
+    correta: 'Text',
+    emoji: '✍️',
+  },
+];
